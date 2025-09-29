@@ -1,0 +1,9 @@
+{
+  "seed": 6,
+  "holdout_frac": 0.2,
+  "n_splits": 5,
+  "pca_dim": 64,
+  "best_threshold": 0.36000000000000004,
+  "has_xgb": true,
+  "features": "fingerprints_only (ECFP2048 + MACCS167 + RDKitFP2048 + Pharm2D)"
+}

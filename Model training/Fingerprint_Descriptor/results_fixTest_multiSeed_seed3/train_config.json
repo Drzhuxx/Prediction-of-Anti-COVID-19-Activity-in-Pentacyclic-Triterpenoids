@@ -1,0 +1,15 @@
+{
+  "seed": 3,
+  "holdout_frac": 0.2,
+  "n_splits": 5,
+  "pca_dim": 64,
+  "use_rdkit_desc": 1,
+  "use_mordred": 1,
+  "mordred_ignore_3d": 1,
+  "var_high_T": 10.0,
+  "has_xgb": true,
+  "has_mordred": true,
+  "best_threshold": 0.36000000000000004,
+  "roc_bootstrap": 400,
+  "fixed_test": true
+}
